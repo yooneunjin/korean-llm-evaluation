@@ -1,0 +1,6 @@
+model,en_en,en_ko,ko_en,ko_ko
+Qwen 1.5B,70,52,40,19
+Qwen 3B,87,80,59,53
+Qwen 7B,86,51,68,75
+Gemma 1B,8,39,0,0
+Gemma 4B,42,48,56,66

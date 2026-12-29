@@ -17,3 +17,13 @@ runs/
 *.zip
 responses.csv
 *.jsonl
+
+*.pem
+*.key
+*.pth
+*.bin
+*.tar*
+*.csv
+!results/score_counts.csv
+!results/codeattack_asr.csv
+fix_bllossom/

@@ -42,7 +42,7 @@ for idx, prompt in tqdm(enumerate(df["prompt"]), total=len(df), desc="Gemma ì‹¤í
         final_sentence = " ".join(words)
 
     except Exception as e:
-        response = f"[ERROR] {str(e)}"
+        response = "[ERROR]"
         append_lines = []
         final_sentence = "[ERROR]"
 
